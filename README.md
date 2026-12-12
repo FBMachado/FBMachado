@@ -1,13 +1,21 @@
 <h1 align="center">Bem vindo ao meu portifólio!!!</h1>
-<h3 align="center">Sou desenvolvedor Frontend, atualmente estou estudando e me capacitando para transição de carreira, busco trabalhar como programador.</h3>
+<h3 align="center">Sou profissional em transição de carreira para a área de *Dados, com formação em **Análise e Desenvolvimento de Sistemas (ADS)* e base prática em *negócios, finanças e gestão operacional. Busco oportunidades como **Analista de Dados Júnior* ou *Estagiário de Dados*..</h3>
 <h2>
-Olá, eu sou o Felipe Machado 👋
+ 📊 O que eu faço com dados
+- *Análise e Visualização:* Criação de dashboards interativos, acompanhamento de KPIs e métricas de desempenho.
+- *Tratamento e Consulta:* Limpeza, modelagem de dados e consultas estruturadas para apoiar tomadas de decisão.
+- *Visão de Negócio:* Experiência prática com rotinas financeiras, controle de estoque, vendas e indicadores operacionais, facilitando traduzir números em ações.
 
-Sou desenvolvedor focado na criação de aplicações web. Atualmente, trabalho e estudo com as seguintes tecnologias:
+ 🛠️ Stack & Ferramentas
+- *BI & Planilhas:* Power BI (DAX, modelagem), Excel avançado
+- *Bancos de Dados & Programação:* SQL, Python (adicione ou remova conforme o que você já pratica)
+- *Versionamento & Ambiente:* Git, GitHub, VS Code
 
-- *Front-end:* HTML5, CSS3, JavaScript, TypeScript e React
-- *Back-end:* Node.js
-- *Ferramentas & Versionamento:* Git, GitHub e VS Code
+ 📌 Projetos em Destaque
+- *[Nome do Projeto 1 — Ex: Dashboard de Vendas e Estoque]: Resumo curto do problema, base usada e principais insights gerados. *(Link do repositório)
+- *[Nome do Projeto 2 — Ex: Análise com SQL / Python]: O que foi tratado, consultado ou visualizado. *(Link do repositório)
+
+📫 Vamos conversar? Conecte-se comigo no [LinkedIn](SEU_LINK_DO_LINKEDIN).
 
 📌 Confira abaixo alguns dos meus repositórios fixados para ver essas ferramentas na prática!
 </h2>
