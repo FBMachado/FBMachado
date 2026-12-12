@@ -1,10 +1,6 @@
 <h1 align="center">Bem vindo ao meu portifólio!!!</h1>
 <h3 align="center">Sou profissional em transição de carreira para a área de *Dados, com formação em **Análise e Desenvolvimento de Sistemas (ADS)* e base prática em *negócios, finanças e gestão operacional. Busco oportunidades como **Analista de Dados Júnior* ou *Estagiário de Dados*..</h3>
 <h2>
- 📊 O que eu faço com dados
-- *Análise e Visualização:* Criação de dashboards interativos, acompanhamento de KPIs e métricas de desempenho.
-- *Tratamento e Consulta:* Limpeza, modelagem de dados e consultas estruturadas para apoiar tomadas de decisão.
-- *Visão de Negócio:* Experiência prática com rotinas financeiras, controle de estoque, vendas e indicadores operacionais, facilitando traduzir números em ações.
 
  🛠️ Stack & Ferramentas
 - *BI & Planilhas:* Power BI (DAX, modelagem), Excel avançado
