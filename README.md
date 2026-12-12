@@ -11,11 +11,7 @@
 - *Bancos de Dados & Programação:* SQL, Python (adicione ou remova conforme o que você já pratica)
 - *Versionamento & Ambiente:* Git, GitHub, VS Code
 
- 📌 Projetos em Destaque
-- *[Nome do Projeto 1 — Ex: Dashboard de Vendas e Estoque]: Resumo curto do problema, base usada e principais insights gerados. *(Link do repositório)
-- *[Nome do Projeto 2 — Ex: Análise com SQL / Python]: O que foi tratado, consultado ou visualizado. *(Link do repositório)
-
-📫 Vamos conversar? Conecte-se comigo no [LinkedIn](SEU_LINK_DO_LINKEDIN).
+📫 Vamos conversar? Conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/felipe-machado-kk/).
 
 📌 Confira abaixo alguns dos meus repositórios fixados para ver essas ferramentas na prática!
 </h2>
