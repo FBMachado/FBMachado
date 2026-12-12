@@ -2,10 +2,11 @@
 <h3 align="center">Sou profissional em transição de carreira para a área de *Dados, com formação em **Análise e Desenvolvimento de Sistemas (ADS)* e base prática em *negócios, finanças e gestão operacional. Busco oportunidades como **Analista de Dados Júnior* ou *Estagiário de Dados*..</h3>
 <h2>
 
- 🛠️ Stack & Ferramentas
-- *BI & Planilhas:* Power BI (DAX, modelagem), Excel avançado
-- *Bancos de Dados & Programação:* SQL, Python (adicione ou remova conforme o que você já pratica)
-- *Versionamento & Ambiente:* Git, GitHub, VS Code
+ 🛠️ Stack & Ferramentas em aprendizagem:
+- *BI & Planilhas:* Power BI (DAX, modelagem)
+- *Bancos de Dados & Programação:* SQL, Python
+--------------------------------------------------
+- *Conhecimentos adquiridos, versionamento & Ambiente:* Git, GitHub, VS Code (IA), HTML, CSS, JavaScript.
 
 📫 Vamos conversar? Conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/felipe-machado-kk/).
 
